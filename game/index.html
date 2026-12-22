@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#101531">
+  <title>Lantern Kart — Festival Mountain Grand Prix</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <main id="game-shell" aria-label="Lantern Kart game">
+    <canvas id="game" width="1280" height="800" aria-label="Lantern Kart racing game"></canvas>
+    <div id="touch-controls" aria-label="Touch controls">
+      <div class="touch-cluster">
+        <button data-control="left" aria-label="Steer left">◀</button>
+        <button data-control="right" aria-label="Steer right">▶</button>
+      </div>
+      <div class="touch-cluster touch-actions">
+        <button data-control="drift" aria-label="Drift">DRIFT</button>
+        <button data-control="brake" aria-label="Brake">▼</button>
+        <button data-control="gas" aria-label="Accelerate">▲</button>
+        <button data-control="item" aria-label="Use item">ITEM</button>
+      </div>
+    </div>
+  </main>
+  <script src="src/track.js"></script>
+  <script src="src/karts.js"></script>
+  <script src="src/items.js"></script>
+  <script src="src/render.js"></script>
+  <script src="src/hud.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
